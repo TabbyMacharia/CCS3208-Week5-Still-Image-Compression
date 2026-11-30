@@ -105,7 +105,7 @@ CCS3208-Week5-Still-Image-Compression/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-GITHUB-USERNAME/CCS3208-Week5-Still-Image-Compression.git
+   git clone https://github.com/TabbyMacharia/CCS3208-Week5-Still-Image-Compression.git
    ```
 
 2. Open the project folder in PyCharm or Jupyter Notebook.
